@@ -7,7 +7,7 @@ rgs = {
 rg2 = {
     name     = "rg-chor-prod-22"
     location = "centralindia"
-}
+
 }
 
 vnets = {
